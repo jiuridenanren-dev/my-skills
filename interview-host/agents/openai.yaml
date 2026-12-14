@@ -1,0 +1,4 @@
+interface:
+  display_name: "访谈主持人"
+  short_description: "通过多轮访谈探索真实经历、需求与想法"
+  default_prompt: "使用 $interview-host 采访我，帮助我深入梳理一个话题。"
